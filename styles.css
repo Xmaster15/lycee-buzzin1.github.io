@@ -1,0 +1,85 @@
+/* Custom animations and component styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        body { font-family: 'Inter', sans-serif; }
+        .fade-in { animation: fadeIn 0.3s; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .buzz-animation { animation: buzz 0.5s infinite; }
+        @keyframes buzz { 
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .timer-low { animation: pulse 1s infinite; }
+        @keyframes pulse {
+            0% { background-color: #fef2f2; }
+            50% { background-color: #fecaca; }
+            100% { background-color: #fef2f2; }
+        }
+        .dark .timer-low { 
+            animation: pulse-dark 1s infinite; 
+        }
+        @keyframes pulse-dark {
+            0% { background-color: #7f1d1d; }
+            50% { background-color: #991b1b; }
+            100% { background-color: #7f1d1d; }
+        }
+        .slide-down {
+            animation: slideDown 0.3s ease-out;
+        }
+        @keyframes slideDown {
+            from { transform: translateY(-10px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        .question-text-dynamic {
+            font-size: clamp(1.5rem, 5vw, 3.5rem);
+            line-height: 1.2;
+            font-weight: 700;
+            text-align: center;
+            word-wrap: break-word;
+            hyphens: auto;
+        }
+        .question-text-large {
+            font-size: clamp(2rem, 6vw, 4rem);
+            line-height: 1.1;
+            font-weight: 800;
+            text-align: center;
+            word-wrap: break-word;
+            hyphens: auto;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .question-options-dynamic {
+            font-size: clamp(1.1rem, 3vw, 1.8rem);
+            line-height: 1.4;
+            font-weight: 500;
+            word-wrap: break-word;
+            hyphens: auto;
+        }
+        .question-options-large {
+            font-size: clamp(1.3rem, 3.5vw, 2.2rem);
+            line-height: 1.3;
+            font-weight: 600;
+            word-wrap: break-word;
+            hyphens: auto;
+        }
+        .question-container {
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 2rem 1rem;
+        }
+        .question-container-large {
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 3rem 1.5rem;
+        }
+        .question-fade-in {
+            animation: questionFadeIn 0.5s ease-out;
+        }
+        @keyframes questionFadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
